@@ -1,0 +1,27 @@
+!Objective Function.  Want maximum on final year 4 growth;
+MAX = 1.07*A4 + 1.08*B4 + 1.06*C4;
+
+!Initial investment;
+A1 + B1 + C1 = 10000;
+
+!Returns for each year constraints;
+A2 + B2 + C2 = 1.05 * A1 + 1.07 * B1 + 1.10 * C1;
+A3 + B3 + C3 = 1.06 * A2 + 1.07 * B2 + 1.08 * C2;
+A4 + B4 + C4 = 1.07 * A3 + 1.08 * B3 + 1.06 * C3;
+
+!Constraints for min and max values client can invest each year per asset;
+2000 <= A1; A1 <= 5000;
+4000 <= B1; B1 <= 7000;
+1000 <= C1; C1 <= 4000;
+
+2000 <= A2; A2 <= 5000;
+4000 <= B2; B2 <= 7000;
+1000 <= C2; C2 <= 4000;
+
+2000 <= A3; A3 <= 5000;
+4000 <= B3; B3 <= 7000;
+1000 <= C3; C3 <= 4000;
+
+2000 <= A4; A4 <= 5000;
+4000 <= B4; B4 <= 7000;
+1000 <= C4; C4 <= 4000;
